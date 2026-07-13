@@ -1,6 +1,7 @@
 import { auth } from "@/lib/auth";
 import { redirect } from "next/navigation";
 import { UrlPreview } from "./_componentes/url";
+import { CardProfile } from "./_componentes/card-profile";
 
 
 export default async function Me() {
@@ -25,6 +26,8 @@ const userData = {
       >
         <UrlPreview  username={userData.uerName}/>
       </section>
+
+      <CardProfile user={userData} />
 
 
     </main >
